@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "AGALR-uWxd.aternos.me:62109",
+    "ip": "AGALR-uWxd.aternos.me",
     "port": 62109,
     "version": "1.20.1",
     "try-creative": false
